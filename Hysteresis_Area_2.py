@@ -4,6 +4,8 @@ import pandas as pd
 
 mu0 = 4e-7 * np.pi
 
+# ENTER CONSTANTS AND ERRORS
+
 n_p, L_p, R_p = 400, 0.043, 2.035
 n_s = 500
 A_sample = 2.62e-6
@@ -74,5 +76,5 @@ def analyse(path):
 
 
 if __name__ == "__main__":
-    for p in sys.argv[1:] or ["transformer_iron_1.csv"]:
+    for p in sys.argv[1:] or ["transformer_iron_1.csv"]:        #change name to your csv name
         analyse(p)
